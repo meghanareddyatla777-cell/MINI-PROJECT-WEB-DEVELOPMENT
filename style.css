@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    text-align: center;
+}
+
+header {
+    background-color: darkred;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    background-color: #333;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+section {
+    padding: 40px;
+    min-height: 250px;
+}
+
+h2 {
+    color: darkred;
+}
+
+.home {
+    background-color: bisque;
+    padding: 80px 20px;
+}
+
+.btn {
+    background-color: darkred;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.food {
+    display: inline-block;
+    background-color: white;
+    width: 200px;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.food img {
+    width: 180px;
+    height: 130px;
+    border-radius: 10px;
+}
+
+.food h3 {
+    color: darkred;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+}
